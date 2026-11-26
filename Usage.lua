@@ -4,6 +4,7 @@ local ToggleKey = Enum.KeyCode.R
 
 local Window = Library:Window({
 	Title = "Danq-Library",
+	TabPosition = "Left",
 	Size = UDim2.new(0, 320, 0, 250),
 	ToggleGuiVisiblity = ToggleKey,
 })
@@ -45,6 +46,9 @@ local aa = MainTab:AddToggle({
 		print("Toggle:", state)
 	end
 })
+
+MainTab:AddDivider({ Title = "Visuals" })
+
 
 MainTab:AddDropdown({
 	Title = "Drop Down",
@@ -119,10 +123,19 @@ SettingsTab:AddKeybind({
 		Library:SetToggleKey(PressedKey)
 	end
 })
+
+SettingsTab:AddDivider({Title = "Misc", Color = Color3.fromRGB(0, 255, 234)})
+
+SettingsTab:AddDropdown({
+	Title = "Tabs Position",
+	Options = {"Top", "Left"},
+	Default = "Left",
+	Callback = function(Value)
+		Library:ChangeTabsPosition(Value)
+	end
+})
 Library:Notify({
 	Title = "123",
 	Text = "Notify",
 	Duration = 10
 })
-
-
