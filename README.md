@@ -1,5 +1,5 @@
 Library written in Lua(u) for GUI development  
-Released in 28.12.25 by BBD31 (GitHub) or qwayrr  
+Released in 28.12.25 by BBD31 (GitHub) or ksas  
 
 Fast and easy to use  
 Designed for custom interfaces and in-game menus  
