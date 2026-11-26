@@ -16,4 +16,4 @@ Code was beautified by: https://goonlinetools.com/lua-beautifier/
   <img src="https://raw.githubusercontent.com/BBD31/Danq-Library/refs/heads/main/image.png" alt="Danq Library Logo">
 </p>
 
-1 update 26.11.25: add divider, element:Set(state)/element:Get(), changable tabs side and fixed text
+1 update 26.11.26: add divider, element:Set(state)/element:Get(), changable tabs side and fixed text
