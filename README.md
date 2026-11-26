@@ -14,3 +14,5 @@ Open-source and free for personal or commercial use
   <img src="https://raw.githubusercontent.com/BBD31/Danq-Library/refs/heads/main/image.png" alt="Danq Library Logo">
 </p>
 Beautified by: https://goonlinetools.com/lua-beautifier/
+
+1 update 26.11.25: add divider, element:Set(state)/element:Get(), changable tabs side and fixed text
