@@ -11,7 +11,7 @@
 Library written in Lua(u) for GUI development
 Released in 28.12.25 by BBD31 (GitHub) or qwayrr
 ------------------------------
-1 update 26.11.25: add divider, element:Set(state)/element:Get(), changable tabs side and fixed text
+1 update 26.11.26: add divider, element:Set(state)/element:Get(), changable tabs side and fixed text
 ------------------------------
 ]]--
 
